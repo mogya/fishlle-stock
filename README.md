@@ -40,10 +40,11 @@ npm run dev
 
 ### Firebase Emulator を使った開発
 
-Auth / Firestore の Emulator を使って開発する場合は、別ターミナルで次を起動します。
+Firestore Emulator の起動や `npm run test:rules:emulator` の実行には JDK 25 以上が必要です。`java -version` で確認できます。
+`npm ci` の実行後、Auth / Firestore の Emulator を別ターミナルで起動します。
 
 ```bash
-firebase emulators:start --only auth,firestore
+npm exec -- firebase emulators:start --only auth,firestore
 ```
 
 その後、Vite の開発サーバーを起動します。
